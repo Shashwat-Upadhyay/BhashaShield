@@ -1,0 +1,25 @@
+# Secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Python virtual environment & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated vectors, checkpoints, and sampled/raw datasets
+data/*.npy
+data/*.npz
+data/reference_comments.csv
+dataset_80_10_10/
+
+# Editor, OS, and local tooling files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.agents/

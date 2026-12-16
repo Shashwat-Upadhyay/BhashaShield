@@ -1,0 +1,12 @@
+{
+  "top_k": 15,
+  "min_neighbor_similarity": 0.15,
+  "likely_hurtful_threshold": 0.6,
+  "unclear_threshold": 0.4,
+  "phrase_bank_min_similarity": 0.45,
+  "sender_alert_window": 10,
+  "sender_alert_threshold": 3,
+  "flagged_results": [
+    "Likely hurtful"
+  ]
+}
