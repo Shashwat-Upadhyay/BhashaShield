@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "description": "Schema for reviewed phrase-bank explanations and suggested replies. Populate entries with curated data; empty examples are ignored.",
+  "required_fields": [
+    "id",
+    "language",
+    "phrase",
+    "category",
+    "explanation_en",
+    "explanation_hi",
+    "replies_en",
+    "replies_hi"
+  ],
+  "entries": [
+    {
+      "id": "",
+      "language": "",
+      "phrase": "",
+      "category": "",
+      "explanation_en": "",
+      "explanation_hi": "",
+      "replies_en": [],
+      "replies_hi": []
+    }
+  ]
+}
