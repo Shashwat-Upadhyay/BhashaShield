@@ -56,6 +56,8 @@ def load_config(config_path: Path = DEFAULT_CONFIG_PATH) -> dict[str, Any]:
         raise ValueError("unclear_threshold must be <= likely_hurtful_threshold")
     if int(config["top_k"]) <= 0:
         raise ValueError("top_k must be positive")
+    if float(config.get("similarity_power", 1.0)) <= 0.0:
+        raise ValueError("similarity_power must be positive")
     return config
 
 
@@ -244,8 +246,9 @@ class SearchIndex:
         top_sims = sims[ordered_idx]
         top_labels = self.labels[ordered_idx]
 
-        # Clip negative similarities so weights stay non-negative when averaging.
-        weights = np.maximum(top_sims, 0.0)
+        # Clip negative similarities and raise to similarity_power so closer matches weigh more.
+        power = float(self.config.get("similarity_power", 1.0))
+        weights = np.maximum(top_sims, 0.0) ** power
         total_weight = float(np.sum(weights))
         abusive_mask = top_labels == 0
 
@@ -254,6 +257,15 @@ class SearchIndex:
         result = self._classify_score(score, max_sim, total_weight)
 
         phrase_match = self._match_phrase_bank(q, lang_code)
+        phrase_verdict_sim = float(
+            self.config.get("phrase_bank_verdict_similarity", 0.75)
+        )
+        if (
+            phrase_match["phrase_similarity"] is not None
+            and phrase_match["phrase_similarity"] >= phrase_verdict_sim
+        ):
+            result = RESULT_LIKELY_HURTFUL
+
         abusive_count = int(np.sum(abusive_mask))
 
         return {

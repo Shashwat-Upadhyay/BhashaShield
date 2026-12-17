@@ -15,7 +15,9 @@ __pycache__/
 data/*.npy
 data/*.npz
 data/reference_comments.csv
+data/val_tune_*
 dataset_80_10_10/
+dataset_80_10_10.zip
 
 # Editor, OS, and local tooling files
 .vscode/
@@ -23,3 +25,4 @@ dataset_80_10_10/
 .DS_Store
 Thumbs.db
 .agents/
+dataset_80_10_10.zip

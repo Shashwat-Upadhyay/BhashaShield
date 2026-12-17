@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "description": "Schema for reviewed phrase-bank explanations and suggested replies. Populate entries with curated data; empty examples are ignored.",
+  "description": "Curated phrase-bank explanations and suggested replies for common hurtful, belittling, or sarcastic patterns across Hindi, Tamil, Telugu, Malayalam, and Kannada.",
   "required_fields": [
     "id",
     "language",
@@ -13,14 +13,260 @@
   ],
   "entries": [
     {
-      "id": "",
-      "language": "",
-      "phrase": "",
-      "category": "",
-      "explanation_en": "",
-      "explanation_hi": "",
-      "replies_en": [],
-      "replies_hi": []
+      "id": "hi-001",
+      "language": "hindi",
+      "phrase": "तुमसे कुछ नहीं होगा, तुम बिल्कुल बेकार हो।",
+      "category": "belittling",
+      "explanation_en": "Calls the recipient useless and dismisses their ability to do anything, which is a common personal putdown.",
+      "explanation_hi": "यह संदेश व्यक्ति को बेकार बताकर उसकी क्षमता को नीचा दिखाता है, जो व्यक्तिगत अपमान का एक रूप है।",
+      "replies_en": [
+        "Please share specific feedback instead of calling me useless.",
+        "I am open to constructive suggestions, not personal remarks."
+      ],
+      "replies_hi": [
+        "कृपया व्यक्तिगत टिप्पणी करने के बजाय स्पष्ट सुझाव दें।",
+        "मैं रचनात्मक बात सुनने को तैयार हूँ, लेकिन इस तरह की बात ठीक नहीं है।"
+      ]
+    },
+    {
+      "id": "hi-002",
+      "language": "hindi",
+      "phrase": "तुम्हें कोई पसंद नहीं करता, तुम हमेशा बेइज्जत होते हो।",
+      "category": "social_exclusion",
+      "explanation_en": "Claims nobody likes or respects the person, aiming to isolate and humiliate them socially.",
+      "explanation_hi": "यह संदेश यह कहकर कि कोई आपको पसंद नहीं करता, सामाजिक रूप से अलग-थलग और शर्मिंदा करने की कोशिश करता है।",
+      "replies_en": [
+        "Speaking for everyone like that is unfair and hurtful.",
+        "Let us keep this conversation respectful and on topic."
+      ],
+      "replies_hi": [
+        "सबकी ओर से ऐसी बात कहना अनुचित और आहत करने वाला है।",
+        "कृपया बातचीत को सम्मानजनक और विषय तक सीमित रखें।"
+      ]
+    },
+    {
+      "id": "hi-003",
+      "language": "hindi",
+      "phrase": "वाह! क्या कमाल किया है, सब कुछ बर्बाद कर दिया।",
+      "category": "sarcasm_blame",
+      "explanation_en": "Uses sarcastic praise to blame and ridicule the recipient for ruining something.",
+      "explanation_hi": "यह संदेश व्यंग्यात्मक तारीफ के ज़रिए व्यक्ति पर सब कुछ खराब करने का दोष और मज़ाक उड़ाता है।",
+      "replies_en": [
+        "If something went wrong, tell me clearly so we can fix it.",
+        "Sarcasm does not help solve the issue—let us talk directly."
+      ],
+      "replies_hi": [
+        "अगर कोई गलती हुई है तो सीधे बताएं ताकि उसे ठीक किया जा सके।",
+        "ताने मारने से समस्या हल नहीं होगी, कृपया साफ बात करें।"
+      ]
+    },
+    {
+      "id": "hi-004",
+      "language": "hindi",
+      "phrase": "अरे भाई, तू तो बड़ा ड्रामेबाज़ है।",
+      "category": "dismissive_mockery",
+      "explanation_en": "Mocks the person as dramatic or fake to dismiss their feelings or concerns.",
+      "explanation_hi": "यह वाक्य सामने वाले की बात या भावनाओं को नाटक बताकर उनका मज़ाक उड़ाता है।",
+      "replies_en": [
+        "Dismissing my point as drama does not address what I said.",
+        "I would appreciate being heard without name-calling."
+      ],
+      "replies_hi": [
+        "मेरी बात को नाटक कहकर टालने से मुद्दे का हल नहीं निकलेगा।",
+        "कृपया बिना मज़ाक उड़ाए मेरी बात सुनें।"
+      ]
+    },
+    {
+      "id": "ta-001",
+      "language": "tamil",
+      "phrase": "உன்னால் எதுவும் செய்ய முடியாது. நீ ஒரு பயனற்றவன்.",
+      "category": "belittling",
+      "explanation_en": "Tells the recipient they cannot do anything and labels them useless, undermining confidence and dignity.",
+      "explanation_hi": "यह तमिल संदेश व्यक्ति को बेकार और कुछ भी करने में असमर्थ बताकर उसका मनोबल गिराता है।",
+      "replies_en": [
+        "Tell me what specifically needs improvement instead of labeling me.",
+        "Personal insults are not helpful—let us focus on the task."
+      ],
+      "replies_hi": [
+        "मुझे बेकार कहने के बजाय बताएं कि कहाँ सुधार की ज़रूरत है।",
+        "व्यक्तिगत तानों के बिना काम की बात पर ध्यान दें।"
+      ]
+    },
+    {
+      "id": "ta-002",
+      "language": "tamil",
+      "phrase": "யாருக்கும் உன்னைப் பிடிக்காது. எல்லோரும் உன்னைப் பார்த்து சிரிக்கிறார்கள்.",
+      "category": "social_exclusion",
+      "explanation_en": "Uses social rejection and mockery ('nobody likes you, everyone laughs at you') to demean the person.",
+      "explanation_hi": "यह संदेश यह कहकर कि कोई पसंद नहीं करता और सब हँसते हैं, व्यक्ति को अपमानित करने की कोशिश करता है।",
+      "replies_en": [
+        "Saying everyone dislikes me is unkind and unnecessary.",
+        "Please do not speak for others to put me down."
+      ],
+      "replies_hi": [
+        "सब लोग नापसंद करते हैं ऐसा कहना अनावश्यक और आहत करने वाला है।",
+        "कृपया दूसरों के नाम पर मुझे नीचा दिखाने की कोशिश न करें।"
+      ]
+    },
+    {
+      "id": "ta-003",
+      "language": "tamil",
+      "phrase": "ஆஹா! என்ன ஒரு அருமையான வேலை! எல்லாவற்றையும் கெடுத்துவிட்டாய்!",
+      "category": "sarcasm_blame",
+      "explanation_en": "Sarcastic praise accusing the recipient of spoiling everything rather than offering helpful feedback.",
+      "explanation_hi": "यह संदेश व्यंग्य में तारीफ करते हुए सारा काम बिगाड़ने का दोष लगाता है।",
+      "replies_en": [
+        "Please point out what broke so I can fix it directly.",
+        "Let us discuss the mistake constructively without sarcasm."
+      ],
+      "replies_hi": [
+        "कृपया सीधे बताएं कि क्या खराब हुआ है ताकि मैं सुधार कर सकूँ।",
+        "बिना ताने मारे गलती पर स्पष्ट चर्चा करें।"
+      ]
+    },
+    {
+      "id": "te-001",
+      "language": "telugu",
+      "phrase": "నీ వల్ల ఏమీ కాదు. నువ్వు పనికిరానివాడివి.",
+      "category": "belittling",
+      "explanation_en": "Dismisses the person as incapable and worthless, which is a direct verbal putdown.",
+      "explanation_hi": "यह तेलुगु संदेश व्यक्ति को किसी काम का नहीं बताकर सीधा अपमान करता है।",
+      "replies_en": [
+        "I am happy to discuss the issue calmly, not personal insults.",
+        "Please share actionable feedback instead of calling me worthless."
+      ],
+      "replies_hi": [
+        "मैं मुद्दे पर शांत चर्चा करने के लिए तैयार हूँ, व्यक्तिगत अपमान के बिना बात करें।",
+        "बेकार कहने के बजाय व्यावहारिक सुझाव दें।"
+      ]
+    },
+    {
+      "id": "te-002",
+      "language": "telugu",
+      "phrase": "నిన్ను ఎవరూ ఇష్టపడరు. అందరూ నిన్ను చూసి నవ్వుకుంటారు.",
+      "category": "social_exclusion",
+      "explanation_en": "Claims nobody likes the recipient and everyone laughs at them, intended to embarrass and isolate.",
+      "explanation_hi": "यह संदेश सामाजिक अस्वीकृति और उपहास ('कोई तुम्हें पसंद नहीं करता, सब तुम पर हँसते हैं') के ज़रिए शर्मिंदा करता है।",
+      "replies_en": [
+        "That comment is hurtful and does not reflect everyone.",
+        "Please keep our conversation respectful."
+      ],
+      "replies_hi": [
+        "यह टिप्पणी आहत करने वाली है और सबकी राय नहीं दर्शाती।",
+        "कृपया हमारी बातचीत में सम्मान बनाए रखें।"
+      ]
+    },
+    {
+      "id": "te-003",
+      "language": "telugu",
+      "phrase": "అబ్బో! నువ్వు పెద్ద నాటకాల రాయుడివి.",
+      "category": "dismissive_mockery",
+      "explanation_en": "Ridicules the recipient as overly dramatic to invalidate what they are saying.",
+      "explanation_hi": "यह वाक्य सामने वाले को नाटकबाज़ बताकर उसकी बात को महत्वहीन दिखाने की कोशिश करता है।",
+      "replies_en": [
+        "Please respond to what I said rather than mocking me.",
+        "Calling it drama does not resolve the concern."
+      ],
+      "replies_hi": [
+        "मज़ाक उड़ाने के बजाय मेरी बात का उत्तर दें।",
+        "इसे नाटक कह देने से समस्या खत्म नहीं होगी।"
+      ]
+    },
+    {
+      "id": "ml-001",
+      "language": "malayalam",
+      "phrase": "നിനക്കൊന്നും ചെയ്യാൻ കഴിയില്ല. നീ തീർത്തും ഉപയോഗമില്ലാത്തവനാണ്.",
+      "category": "belittling",
+      "explanation_en": "Tells the recipient they can do nothing and are completely useless, a direct demeaning remark.",
+      "explanation_hi": "यह मलयालम संदेश व्यक्ति को पूरी तरह बेकार और असमर्थ बताकर नीचा दिखाता है।",
+      "replies_en": [
+        "Calling me useless is unfair; let me know what you need fixed.",
+        "Please avoid personal attacks and stick to the topic."
+      ],
+      "replies_hi": [
+        "मुझे पूरी तरह बेकार कहना अनुचित है; बताएं कि क्या सुधार करना है।",
+        "कृपया व्यक्तिगत हमले न करें और विषय पर बात करें।"
+      ]
+    },
+    {
+      "id": "ml-002",
+      "language": "malayalam",
+      "phrase": "നിന്നെ ആരും ഇഷ്ടപ്പെടുന്നില്ല. എല്ലാവരും നിന്നെ കളിയാക്കുന്നു.",
+      "category": "social_exclusion",
+      "explanation_en": "Asserts that everyone dislikes and ridicules the person, attempting social humiliation.",
+      "explanation_hi": "यह संदेश यह कहकर कि कोई पसंद नहीं करता और सब मज़ाक उड़ाते हैं, व्यक्ति को अपमानित करता है।",
+      "replies_en": [
+        "I do not accept comments meant to humiliate me.",
+        "Let us keep this respectful and constructive."
+      ],
+      "replies_hi": [
+        "अपमानित करने के उद्देश्य से की गई टिप्पणी मुझे स्वीकार नहीं है।",
+        "आइए बातचीत को सम्मानजनक और सकारात्मक रखें।"
+      ]
+    },
+    {
+      "id": "ml-003",
+      "language": "malayalam",
+      "phrase": "കൊള്ളാം! എല്ലാം നശിപ്പിച്ചു കളഞ്ഞല്ലോ!",
+      "category": "sarcasm_blame",
+      "explanation_en": "Sarcastic exclamation blaming the recipient for ruining everything.",
+      "explanation_hi": "यह व्यंग्यात्मक वाक्य सब कुछ बर्बाद करने का दोष सामने वाले पर डालता है।",
+      "replies_en": [
+        "Tell me clearly what went wrong so we can fix it.",
+        "Sarcasm is not constructive—let us focus on the solution."
+      ],
+      "replies_hi": [
+        "साफ बताएं कि क्या गड़बड़ हुई ताकि उसे सुधारा जा सके।",
+        "तानों से समाधान नहीं निकलेगा, कृपया हल पर ध्यान दें।"
+      ]
+    },
+    {
+      "id": "kn-001",
+      "language": "kannada",
+      "phrase": "ನಿನ್ನಿಂದ ಏನೂ ಆಗುವುದಿಲ್ಲ. ನೀನು ಸಂಪೂರ್ಣವಾಗಿ ಪ್ರಯೋಜನವಿಲ್ಲದವನು.",
+      "category": "belittling",
+      "explanation_en": "States the person cannot accomplish anything and is completely useless, undermining their self-worth.",
+      "explanation_hi": "यह कन्नड़ संदेश व्यक्ति को पूरी तरह बेकार और असफल बताकर उसका अपमान करता है।",
+      "replies_en": [
+        "Please focus on specific feedback rather than calling me useless.",
+        "I am ready to improve what is needed, without personal insults."
+      ],
+      "replies_hi": [
+        "बेकार कहने के बजाय कृपया स्पष्ट और उपयोगी सुझाव दें।",
+        "मैं बिना व्यक्तिगत अपमान के सुधार करने को तैयार हूँ।"
+      ]
+    },
+    {
+      "id": "kn-002",
+      "language": "kannada",
+      "phrase": "ನಿನ್ನನ್ನು ಯಾರೂ ಇಷ್ಟಪಡುವುದಿಲ್ಲ. ಎಲ್ಲರೂ ನಿನ್ನನ್ನು ನೋಡಿ ನಗುತ್ತಾರೆ.",
+      "category": "social_exclusion",
+      "explanation_en": "Tells the recipient nobody likes them and everyone laughs at them to cause embarrassment.",
+      "explanation_hi": "यह संदेश यह कहकर कि कोई पसंद नहीं करता और सब हँसते हैं, व्यक्ति को शर्मिंदा करने की कोशिश करता है।",
+      "replies_en": [
+        "Trying to make someone feel excluded is hurtful.",
+        "Please keep your comments respectful."
+      ],
+      "replies_hi": [
+        "किसी को अलग-थलग महसूस कराना आहत करने वाला व्यवहार है।",
+        "कृपया अपनी बात सम्मानजनक तरीके से कहें।"
+      ]
+    },
+    {
+      "id": "kn-003",
+      "language": "kannada",
+      "phrase": "ಅಯ್ಯೋ, ನೀನು ದೊಡ್ಡ ಕಾಮಿಡಿ ಪೀಸ್ ಕಣೋ!",
+      "category": "dismissive_mockery",
+      "explanation_en": "Mocks the recipient as a joke or laughingstock instead of engaging seriously.",
+      "explanation_hi": "यह कन्नड़ वाक्य व्यक्ति को मज़ाक का पात्र बताकर उसकी बात को खारिज करता है।",
+      "replies_en": [
+        "Please do not turn a serious conversation into mockery.",
+        "Respond to my point directly instead of making fun of me."
+      ],
+      "replies_hi": [
+        "कृपया गंभीर बातचीत को मज़ाक न बनाएं।",
+        "मेरा मज़ाक उड़ाने के बजाय सीधे मुद्दे का जवाब दें।"
+      ]
     }
   ]
 }

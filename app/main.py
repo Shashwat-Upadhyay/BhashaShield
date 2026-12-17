@@ -152,6 +152,7 @@ def public_config() -> dict[str, Any]:
     return {
         "embed_mode": index.embed_mode,
         "top_k": int(cfg["top_k"]),
+        "similarity_power": float(cfg.get("similarity_power", 1.0)),
         "likely_hurtful_threshold": float(cfg["likely_hurtful_threshold"]),
         "unclear_threshold": float(cfg["unclear_threshold"]),
         "phrase_bank_min_similarity": float(cfg["phrase_bank_min_similarity"]),

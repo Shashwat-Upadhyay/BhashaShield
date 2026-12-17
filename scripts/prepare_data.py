@@ -20,7 +20,7 @@ LANGUAGE_TRAIN_FILES: dict[str, str] = {
 VALID_LABELS: tuple[int, int] = (0, 1)  # 0 = abusive, 1 = non-abusive
 DEFAULT_INPUT_DIR = Path("dataset_80_10_10")
 DEFAULT_OUTPUT_PATH = Path("data/reference_comments.csv")
-DEFAULT_SAMPLES_PER_LABEL = 2000
+DEFAULT_SAMPLES_PER_LABEL = 9266  # Max balanced count across all 5 languages (Malayalam abusive cap)
 DEFAULT_SEED = 42
 
 
